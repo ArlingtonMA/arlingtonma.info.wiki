@@ -16,3 +16,4 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 - https://project-open-data.cio.gov/v1.1/schema/
 - https://www.w3.org/TR/vocab-dcat/
 - http://www.oecd.org/gov/digital-government/open-government-data.htm
+- https://opendefinition.org/od/2.1/en/
