@@ -6,6 +6,7 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 - [Federal Open Data Portal](https://www.data.gov/open-gov/) may have relevant standards or structure suggestions worth following.
 - The [MA State Open Data Portal](https://opendata.digital.mass.gov/#/) currently includes 106 records about Arlington, all of them documents (not spreadsheets) of various types.
 - [MA State Municipal Databank](https://www.mass.gov/municipal-databank-data-analytics-including-cherry-sheets) has a variety of high-level reports about all towns/cities in MA.
+- [UMass Boston list of other useful MA Data sources](https://umb.libguides.com/stats/massachusettsstats) - a list of various specific data sources in MA
 - The [Town's Public Records Center](https://www.arlingtonma.gov/departments/town-manager/public-records-center) includes instructions for making public record or open meeting requests, as well as some useful links to frequently requested data from various departments, including employee pay plans, tax rates, and more.
 - The [Town's Employee Handbook](https://www.arlingtonma.gov/departments/human-resources/for-employees) pages include detailed salary breakdowns for employees as well as benefits and policy information.
 
@@ -29,6 +30,10 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 
 - [Population by year](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.Population.population_main) (MA calculations, from census)
 - [US Census aggregate data for town](https://www.census.gov/quickfacts/fact/table/arlingtoncdpmassachusetts/AFN120212,,Aggregated)
+
+## US Census Data
+
+- [Statistical Abstracts](https://www.census.gov/library/publications/time-series/statistical_abstracts.html) included a variety of statistical reports each year in the US through 2011, when the program was discontinued.
 
 ## Open Data Standards
 
