@@ -26,6 +26,11 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
   - The [Capital Planning Reports To Town Meeting](https://www.arlingtonma.gov/town-governance/all-boards-and-committees/capital-planning-committee/reports-to-town-meeting) include a review with the town manager around multi-year capital planning (data from 2004-current).
   - [Property Tax and Assement Data](https://www.arlingtonma.gov/departments/assessor/tax-information) includes town-wide information on tax classifications, rates, and changes (selected data from 1929; detailed data from 2005-current).
 
+## Municipality Statistics
+
+- [Housing per square mile by municipality](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.HousingSqMIle), includes land vs. water size (1999, 2009 datasets) DLS-HousingSqMile.xls
+- [Road miles by municipality](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.RoadMIles) (2004-2013 datasets) DLS-RoadMiles.xls
+
 ## Individual statistics
 
 - [Population by year](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.Population.population_main) (MA calculations, from census)
@@ -37,6 +42,7 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 
 ## Open Data Standards
 
+- http://census.okfn.org/en/latest/ Open Data Census, measuring what's open.
 - https://sunlightfoundation.com/policy/opendatafaq/
 - https://18f.gsa.gov/
 - https://resources.data.gov/
