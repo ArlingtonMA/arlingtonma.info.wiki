@@ -19,8 +19,8 @@ While project contributors will exercise choice in **which** data sets they work
 
 ## Short Term Goals
 
-- Choose GHPages remote theme (Shane prefers Minimal Mistakes for simplicity)
-- Publish landing pages and starting FAQ
+- ~~Choose GHPages remote theme~~
+- ~~Publish landing pages and starting FAQ~~
 - Noodle on some simple datasets to publish focused on current events around school issues
 - Build core community expectations, code of conduct, interest and skill areas, etc. 
 
@@ -28,8 +28,8 @@ While project contributors will exercise choice in **which** data sets they work
 
 - GitHub Pages on /doc for all primary landing pages or other static site infrastructure
 - Provide at least CSV downloads for any data that makes sense to expose as tables; CSV provides maximum reuse even just to use as a spreadsheet.
-- Interactive features: TBD
-- Data schema standards: TBD
+- See also: [Tooling ideas](https://github.com/ArlingtonMA/arlingtonma.info/wiki/Tooling).
+- See also: [Data Sources ideas](https://github.com/ArlingtonMA/arlingtonma.info/wiki/Open-Data-Resources).
 - What's the next things to consider as we build up?
 
 ## Licensing

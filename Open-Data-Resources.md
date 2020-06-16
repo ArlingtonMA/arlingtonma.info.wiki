@@ -1,6 +1,8 @@
-Where practical, we should design for simplicty in re-use, so it's easy for any other open data project to access our work. 
+Where practical, we should design for simplicty in re-use, so it's easy for any other open data project to access our work.  Listings of potential data sources or other ideas are below; see the [Tooling page for listings of potential technologies](https://github.com/ArlingtonMA/arlingtonma.info/wiki/Tooling) for the site.
 
 ## Open Data Sites We Might Leverage
+
+- [Data Portals](https://dataportals.org/) - meta-listing of open government data portals at a high level. 
 
 ## General Government Data
 - [Federal Open Data Portal](https://www.data.gov/open-gov/) may have relevant standards or structure suggestions worth following.
@@ -40,14 +42,3 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 
 - [Statistical Abstracts](https://www.census.gov/library/publications/time-series/statistical_abstracts.html) included a variety of statistical reports each year in the US through 2011, when the program was discontinued.
 
-## Open Data Standards
-
-- http://census.okfn.org/en/latest/ Open Data Census, measuring what's open.
-- https://sunlightfoundation.com/policy/opendatafaq/
-- https://18f.gsa.gov/
-- https://resources.data.gov/
-- https://www.codeforamerica.org/
-- https://project-open-data.cio.gov/v1.1/schema/
-- https://www.w3.org/TR/vocab-dcat/
-- http://www.oecd.org/gov/digital-government/open-government-data.htm
-- https://opendefinition.org/od/2.1/en/
