@@ -6,5 +6,13 @@ This project is just getting started - we need your ideas and help to build it! 
 
 **Project Lead:** [@ShaneCurcuru](https://github.com/ShaneCurcuru/)
 
-**Project Contributors:** 
-- TBD
+**Project Contributors:**
+
+- Add your name and link here!
+
+**Project Documentation**
+
+- Task listing - **data** from town we want to request (Ask Annie for access): https://docs.google.com/spreadsheets/d/1WO6lNdlV6X6RhXMflAXo-K-A6FXn5Z4hYZ2yyz1Hl0Q/edit?usp=drive_web&ouid=102899375184881381224
+- Task listing - **code / tech** stuff: GitHub Issues in this repo.
+- Website, tech, data format, tooling docs - use GitHub wiki here for this, like the Project Roadmap.
+- Project management / town engagement planning - see Annie.
