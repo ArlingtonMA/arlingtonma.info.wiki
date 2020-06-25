@@ -15,7 +15,7 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 ### Finance And Budget Data
 - [Municipal Finance Trends Dashboard](https://www.mass.gov/service-details/municipal-finance-trend-dashboard) provides basic financial data with comparisons between communities or trends over time. 
 - [Arlington Financial & Budget Information](https://www.arlingtonma.gov/town-governance/financial-budget-information) - homepage for town's budget data.
-  - [Arlington Visual Budget](http://arlingtonvisualbudget.org/) - provides a graphical top-level view of town expenses and revenue by category, using treemaps and charts.
+  - [Arlington Visual Budget](http://arlingtonvisualbudget.org/) - provides a graphical top-level view of town expenses and revenue by category, using treemaps and charts; and the [Arlington Visual Budget Explainer](https://arlington.vb2.visgov.com/) providing useful explainers to how it works.
   - [Public Annual Financial Report](https://www.arlingtonma.gov/departments/town-manager/public-annual-financial-report-pafr) (BPAFR) is a very high level four page summary table of key town finances (data from 2011-current).
   - [Town Manager's Annual Budget & Financial Report ](https://www.arlingtonma.gov/departments/town-manager/town-manager-s-annual-budget-financial-report) - a detailed financial plan and figures provided by the Town Manager to the Select Board before Town Meeting (data from 2007-current).
   - [Annual Town Reports](https://www.arlingtonma.gov/town-governance/annual-reports) are a rollup of all major town department and committee reports and budgets that are presented at Town Meeting (data from 2005-current).
@@ -32,6 +32,14 @@ Where practical, we should design for simplicty in re-use, so it's easy for any 
 
 - [Housing per square mile by municipality](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.HousingSqMIle), includes land vs. water size (1999, 2009 datasets) DLS-HousingSqMile.xls
 - [Road miles by municipality](https://dlsgateway.dor.state.ma.us/reports/rdPage.aspx?rdReport=Socioeconomic.RoadMIles) (2004-2013 datasets) DLS-RoadMiles.xls
+
+## Comparable Town Government Links
+
+- [Comparable town major department](https://menotomymatters.com/comparable/) (school, budget, police, etc.) landing pages.
+- Data Catalog of [Comparable town annual reports listing](https://github.com/ArlingtonMA/arlingtonma.info/blob/master/docs/data/governance/annual-reports.json) (in progress)
+Shane has built a listing of landing pages for major town departments & annual reports in all comparable towns here:
+
+ 
 
 ## Individual statistics
 
