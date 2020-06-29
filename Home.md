@@ -8,7 +8,7 @@ This project is just getting started -- we need your ideas and help to build it!
 
 **Project Contributors:**
 
-- [@BobSprague]
+- @BobSprague
 
 **Project Documentation**
 
