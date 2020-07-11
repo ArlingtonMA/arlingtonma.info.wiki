@@ -35,6 +35,25 @@ Short term, the goal is to create a static and no-maintenance site showcasing to
 
 A view on [Cambridge's data portal plans](https://www.cambridgema.gov/Departments/opendata/News/2018/11/opendatastrategicplan). [Brookline](https://data.brooklinema.gov/), and [Somerville](https://data.somervillema.gov/) also have open data portals currently. 
 
+## Directory Structure
+
+```bash
+arlingtonma.info
+├── src                # Scraping or data utilities - not built into production website
+|  ├── townparser.rb   # Simplistic town website link scraper
+├── docs               # Root of github-pages / Jekyll style website
+|  ├── _data           # DO NOT USE (see data instead)
+|  ├── _includes       # Jekyll include files defining layouts, etc.
+|  ├── _pages          # Web pages for meta-concepts in the site: About page, data sources, etc.
+|  ├── _posts          # Blog-like web pages for individual data visualizations or descriptive data overviews
+|  ├── data            # Data files and corresponding .json dcat:Dataset files about them
+|  ├── assets          # JS, CSS, other code files used in the production website
+|    ├── css
+|    |  └── main.scss  # Custom stylesheet for our site (most CSS is in minimal-mistakes theme)
+|    ├── images        # Image assets for posts/pages/collections/etc.
+|    ├── js            # Included and custom js files for visualizations
+```
+
 ## Current Technologies Used In This Site
 
 The site is currently designed with: _(subject to change as more contributors join!)_
