@@ -17,7 +17,7 @@ Short term plans are to use simple enough JSON metadata for all datasets now tha
 
 ## Notes On JSON Metadata
 
-The JSON schema is based on [DCAT-US Schema v1.1 (Project Open Data Metadata Schema)](https://resources.data.gov/schemas/dcat-us/v1.1/) [(sample files from US)](https://resources.data.gov/schemas/dcat-us/v1.1/metadata-resources/#sample-data-files).
+The JSON schema is based on [DCAT-US Schema v1.1 (Project Open Data Metadata Schema)](https://resources.data.gov/schemas/dcat-us/v1.1/) (see [sample files from US](https://resources.data.gov/schemas/dcat-us/v1.1/metadata-resources/#sample-data-files)).
 
 Note that we're not currently doing strict JSON schema compatibility; for the time being, the .json format should be easy enough to write by hand and display using simple jekyll/liquid templates - see [_includes/dataset.html](https://github.com/ArlingtonMA/arlingtonma.info/blob/master/docs/_includes/dataset.html) et al.
 
