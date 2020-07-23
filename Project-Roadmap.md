@@ -4,7 +4,7 @@ As we're just getting started, there's a lot of planning to do for building a pr
 
 - Providing a responsible, easy to consume, and standards-based open data portal
 - Including reputable and canonical source links for all data presented
-- Providing simple to download and consume data sets
+- Providing data sets that are simple to download and consume
 - Including visualizations where useful
 - Focused on Arlington, MA town government and directly related groups or issues
  
@@ -34,7 +34,7 @@ While project contributors will exercise choice in **which** data sets they work
 
 ## Licensing
 
-Everything is produced here is licensed Apache-2.0 for maximum reuse for any purposes, by all.  Various specific data sets may be copied under their existing licenses where required.
+Everything produced here is licensed Apache-2.0 for maximum reuse for any purpose, by all.  Various specific data sets may be copied under their existing licenses where required.
 
 If project contributors vote, we may consider other similarly permissive licenses for cases that make sense (for example: any explanatory text about the site or data may better fit under CC-BY licenses).
 
