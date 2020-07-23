@@ -71,6 +71,6 @@ Personally, I use:
 - OSX Catalina
 - [VS Code](https://code.visualstudio.com/)
 
-## Considerations for Others' Coding Setups
+## Considerations for Contributors' Coding Setups
 
-The ability to contribute shouldn't require invasive changes to volunteers' existing setups. E.g. the ability to contribute should be accessible to those running different operating systems or preferring access to different kinds of development tools, e.g. inclusive of both visual IDEs (like VS Code) and command-line tools (like vim or emacs).
+The ability to contribute shouldn't require invasive changes to volunteers' existing setups. E.g. the ability to contribute should be accessible to those running different operating systems or preferring different kinds of development tools, e.g. visual IDEs (like VS Code) and command-line tools (like vim or emacs).
