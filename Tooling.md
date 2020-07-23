@@ -73,4 +73,4 @@ Personally, I use:
 
 ## Considerations for Others' Coding Setups
 
-The ability to contribute shouldn't require invasive changes to volunteer's existing setups. E.g. the ability to contribute should be accessible to those running different operating systems or preferring access to different kinds of development tools, e.g. inclusive of both visual IDEs (like VS Code) and command-line tools (like vim or emacs).
+The ability to contribute shouldn't require invasive changes to volunteers' existing setups. E.g. the ability to contribute should be accessible to those running different operating systems or preferring access to different kinds of development tools, e.g. inclusive of both visual IDEs (like VS Code) and command-line tools (like vim or emacs).
