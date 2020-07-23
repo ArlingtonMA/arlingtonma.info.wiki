@@ -9,6 +9,7 @@ This project is just getting started -- we need your ideas and help to build it!
 **Project Contributors:**
 
 - @BobSprague
+- [@gchristiana](https://github.com/gchristiana)
 
 **Project Documentation**
 
