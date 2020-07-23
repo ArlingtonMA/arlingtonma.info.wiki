@@ -9,7 +9,7 @@ Short term, the goal is to create a static and no-maintenance site showcasing to
 - If the town does not have sufficient _resources_ to help much:
   - Continue building a _static site on GitHub Pages_ with simple layouts of data files and metadata that others can repurpose.  Zero maintenance, practical to do with only volunteers, but also limited - we'd be hard pressed to keep data updated regularly or to cover all the different areas of town government that might be useful.
 - If the town wants to help, but lacks resources (or funds) to drive this:
-  - Build out a [CKAN](https://ckan.org/)/[DKAN](https://getdkan.org/) site, and _share administration_ with town employees.  This can be done with some volunteer work and enough cash to pay for a simple virtual server hosting plan, using all open source software.  Town employees would curate and upload data as their time permits; and our volunteers would do most of the admin and maintenane of the site.  The advantage is much better security and interoperability (this would support solid API access to the data too).
+  - Build out a [CKAN](https://ckan.org/)/[DKAN](https://getdkan.org/) site, and _share administration_ with town employees.  This can be done with some volunteer work and enough cash to pay for a simple virtual server hosting plan, using all open source software.  Town employees would curate and upload data as their time permits; and our volunteers would do most of the admin and maintenance of the site.  The advantage is much better security and interoperability (this would support solid API access to the data too).
 - If the town wants to run a real data portal (and has some funding):
   - If this happens, it's really up to town IT to drive the technical solution using something like Socrata or ArcGIS to publish data for all town departments.  Volunteers would then help as able to request or help format new datasets, and build visualizations based off of the town's official portal.
 
@@ -70,3 +70,7 @@ Personally, I use:
 
 - OSX Catalina
 - [VS Code](https://code.visualstudio.com/)
+
+## Considerations for Others' Coding Setups
+
+The ability to contribute shouldn't require invasive changes to volunteer's existing setups. E.g. the ability to contribute should be accessible to those running different operating systems or preferring access to different kinds of development tools, e.g. inclusive of both visual IDEs (like VS Code) and command-line tools (like vim or emacs).
